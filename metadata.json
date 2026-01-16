@@ -1,0 +1,7 @@
+{
+  "name": "O Patrão Dashboard",
+  "description": "A retro-themed dashboard for managing restaurant stock and finances, featuring AI-powered invoice scanning.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

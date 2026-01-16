@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>O Patrão Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bevan&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cream: '#fcf6e3',
+              'cream-dark': '#f0e6cc',
+              patrao: {
+                red: '#c0392b',
+                darkRed: '#a93226',
+                brown: '#5d4037',
+                yellow: '#f1c40f',
+                green: '#27ae60',
+                darkGreen: '#1e8449'
+              }
+            },
+            fontFamily: {
+              header: ['"Alfa Slab One"', 'serif'],
+              subHeader: ['"Bevan"', 'serif'],
+              body: ['"Roboto"', 'sans-serif'],
+            },
+            boxShadow: {
+              'retro': '0px 4px 0px 0px rgba(93, 64, 55, 1)',
+              'retro-sm': '0px 2px 0px 0px rgba(93, 64, 55, 1)',
+              'inner-shine': 'inset 0 2px 4px rgba(255,255,255,0.5), inset 0 -2px 4px rgba(0,0,0,0.2)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #fcf6e3;
+        background-image: radial-gradient(#e0d6b6 1px, transparent 1px);
+        background-size: 20px 20px;
+        -webkit-tap-highlight-color: transparent;
+      }
+      /* Utility to hide scrollbar but keep functionality */
+      .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+      }
+      .scrollbar-hide {
+          -ms-overflow-style: none;
+          scrollbar-width: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "recharts": "https://esm.sh/recharts@2.15.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
